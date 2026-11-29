@@ -11,3 +11,13 @@ backup/
 Thumbs.db
 # Private application source and configuration
 .avgape-private/
+
+# Local configuration, development artifacts, and agent instructions
+.env.*
+/node_modules/
+/.next/
+/out/
+/AGENTS.md
+*.log
+*.tsbuildinfo
+*.map
