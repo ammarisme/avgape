@@ -1,4 +1,13 @@
+backup/
 .env
 
+# agy CLI session cache
+.agents/.session/
+.agents/cache/
+.agents
+
+# OS
+.DS_Store
+Thumbs.db
 # Private application source and configuration
 .avgape-private/
