@@ -1,1 +1,4 @@
 .env
+
+# Private application source and configuration
+.avgape-private/
